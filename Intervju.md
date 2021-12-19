@@ -4,17 +4,17 @@ Otprilike, šta se očekuje od ove aplikacije? Koja je njena svrha da recimo nis
 U nastavku nekoliko pitanja vezanih za detaljniju analizu projekta, naravno, bio bih zahvalan ukoliko bih dobio malo kraci okvirni esejski odgovor na prethodno postavljena pitanja.
 
 1. Koliko korisnika treba da ima ova aplikacija?
-    a) Tj. da li treba posebna razlika za admina i korisnika?
-    b) koje su posebne razlike između admina i korisnika onda u ovoj aplikaciji?
-    d) koje informacije treba sadržavati admin, a koje od njih trebaju biti vidljive ostalim korisnicima?
+    - Tj. da li treba posebna razlika za admina i korisnika?
+    - koje su posebne razlike između admina i korisnika onda u ovoj aplikaciji?
+    - koje informacije treba sadržavati admin, a koje od njih trebaju biti vidljive ostalim korisnicima?
 2. Da li treba naznačiti da je dan koji je u toku radne sedmice istekao u nekom poslu popunjen te ostaviti taj radni dan zabilježen na aplikaciji ili potpuno obrisati taj radni dan?
 3. Da li korisnici mogu promijeniti password i username?
-    a) Da li postoji neka restrikcija na username?
-    b) Da li postoji neka restrikcija na password?
+    - Da li postoji neka restrikcija na username?
+    - Da li postoji neka restrikcija na password?
 4. Da li se radni dani trebaju razvrstavati i bilježiti po sedmicama ili po mjesecu ili jednostavno bilježiti svaki radni dan?
-    a) dakle da li su potrebne kolekcije mjeseci?
-    b) da li su potrebne kolekcije sedmica?
-    c) da li su potrebna razvrstavanja radnih dana i prekovremenog posla i vikenda?
+    - dakle da li su potrebne kolekcije mjeseci?
+    - da li su potrebne kolekcije sedmica?
+    - da li su potrebna razvrstavanja radnih dana i prekovremenog posla i vikenda?
 5. Kakav meni treba da bude i koje su njegove osnovne funkcije koje očekujete?
     - koje još prozore pored menija treba da ima ova aplikacija?
 6. Da li postoji neka online platforma koja ima sličnosti sa aplikacijom koju vi zahtijevate?
