@@ -3,12 +3,12 @@ Otprilike, šta se očekuje od ove aplikacije? Koja je njena svrha da recimo nis
 
 U nastavku nekoliko pitanja vezanih za detaljniju analizu projekta, naravno, bio bih zahvalan ukoliko bih dobio malo kraci okvirni esejski odgovor na prethodno postavljena pitanja.
 
-1. Koliko korisnika treba da ima ova aplikacija?
+- Koliko korisnika treba da ima ova aplikacija?
     - Tj. da li treba posebna razlika za admina i korisnika?
     - koje su posebne razlike između admina i korisnika onda u ovoj aplikaciji?
     - koje informacije treba sadržavati admin, a koje od njih trebaju biti vidljive ostalim korisnicima?
-2. Da li treba naznačiti da je dan koji je u toku radne sedmice istekao u nekom poslu popunjen te ostaviti taj radni dan zabilježen na aplikaciji ili potpuno obrisati taj radni dan?
-3. Da li korisnici mogu promijeniti password i username?
+- Da li treba naznačiti da je dan koji je u toku radne sedmice istekao u nekom poslu popunjen te ostaviti taj radni dan zabilježen na aplikaciji ili potpuno obrisati taj radni dan?
+- Da li korisnici mogu promijeniti password i username?
     - Da li postoji neka restrikcija na username?
     - Da li postoji neka restrikcija na password?
 4. Da li se radni dani trebaju razvrstavati i bilježiti po sedmicama ili po mjesecu ili jednostavno bilježiti svaki radni dan?
