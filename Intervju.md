@@ -11,20 +11,20 @@ U nastavku nekoliko pitanja vezanih za detaljniju analizu projekta, naravno, bio
 - Da li korisnici mogu promijeniti password i username?
     - Da li postoji neka restrikcija na username?
     - Da li postoji neka restrikcija na password?
-4. Da li se radni dani trebaju razvrstavati i bilježiti po sedmicama ili po mjesecu ili jednostavno bilježiti svaki radni dan?
+- Da li se radni dani trebaju razvrstavati i bilježiti po sedmicama ili po mjesecu ili jednostavno bilježiti svaki radni dan?
     - dakle da li su potrebne kolekcije mjeseci?
     - da li su potrebne kolekcije sedmica?
     - da li su potrebna razvrstavanja radnih dana i prekovremenog posla i vikenda?
-5. Kakav meni treba da bude i koje su njegove osnovne funkcije koje očekujete?
+- Kakav meni treba da bude i koje su njegove osnovne funkcije koje očekujete?
     - koje još prozore pored menija treba da ima ova aplikacija?
-6. Da li postoji neka online platforma koja ima sličnosti sa aplikacijom koju vi zahtijevate?
+- Da li postoji neka online platforma koja ima sličnosti sa aplikacijom koju vi zahtijevate?
     - da li postoji neka offline aplikacija koja zadovoljava navedeno? Ukoliko je odgovor "da", da li biste poslali demonstraciju iste?
-7. Koliko boja bih trebao koristiti za aplikaciju? Koji spektar boja da koristim?
-8. Koliko prozora treba da ima ova aplikacija? Koji su to?
-9. Da li treba razvrstati lokacije poslova? Da li uopšte treba dodavati lokaciju?
-10. Da li poslovi trebaju sadržavati slike? Koliko maksimalno po poslu, a koliko minimalno?
-11. Da li korisnici mogu dobijati značke za redovnost na poslu? Nešto tipa 3 mjeseca bez minute kašnjenja ili odlaženja ranije sa posla?
-14. Koji vid pretrage treba da bude dostupan? 
+- Koliko boja bih trebao koristiti za aplikaciju? Koji spektar boja da koristim?
+- Koliko prozora treba da ima ova aplikacija? Koji su to?
+- Da li treba razvrstati lokacije poslova? Da li uopšte treba dodavati lokaciju?
+- Da li poslovi trebaju sadržavati slike? Koliko maksimalno po poslu, a koliko minimalno?
+- Da li korisnici mogu dobijati značke za redovnost na poslu? Nešto tipa 3 mjeseca bez minute kašnjenja ili odlaženja ranije sa posla?
+- Koji vid pretrage treba da bude dostupan? 
     - pretraga korisnika?
     - kakve pretrage admin treba da ima?
-15. Da li su neki podaci smješteni u neku datoteku? Ako jesu, kako su organizovani i koji vid podataka je sačuvan?
+- Da li su neki podaci smješteni u neku datoteku? Ako jesu, kako su organizovani i koji vid podataka je sačuvan?
