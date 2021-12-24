@@ -28,3 +28,30 @@ U nastavku nekoliko pitanja vezanih za detaljniju analizu projekta, naravno, bio
     - pretraga korisnika?
     - kakve pretrage admin treba da ima?
 - Da li su neki podaci smješteni u neku datoteku? Ako jesu, kako su organizovani i koji vid podataka je sačuvan?
+
+***
+
+Odgovori na pitanja:
+
+Aplikacija podrazumijeva daily tasks svakog uposlenika, te ujedno i bilježi planirano radno vrijeme svakog korisnika (tako što vremenski taskovi bi trebali pokriti radno vrijeme).
+Za taskove poželjno je imati i status kao opciju da bi se mogla voditi evidencija o tome koji je određen koji nije. Korisnik jednostavno ima uvid u svoje prošle i trenutne taskove.
+Administrator/nadređeni ima uvid u taskove svojih podređenih.
+
+1. -Potrebno je osigurati razliku između pojednog korisnika/radnika i njegovog nadređenog/administratora
+
+   -Korisnik može vidjeti svoje vlastite taskove (dodavati, brisati, editovati) dok administrator može vidjeti taskove svojih podređenih.
+
+   -Administrator može ostaviti komentar na task korisnika, taj komentar korisnik može vidjeti (u smislu komentara "Odlično odrađeno", "Potrebno uraditi detaljnije")...
+2. Treba ostajati evidencija o svim radnim danima i svim taskovima, oni ne smiju biti obrisani u cilju vođenja evidencije duži vremenski period.
+3. Nije potrebno omogućiti promjenu passworda i username. Prilikom registracije vrši se validacija passworda i e-maila. Email mora biti u ispravnom formatu. Password mora imati minimalno jedno veliko slovo, jedan broj, jedan specijalni znak, te ukupno minimalno 8 karaktera.
+4. Ukoliko primjetite da vam je lakše održavati taskove možete ih podijeliti po sedmicama, mjesecima, godinama. Neće biti potrebno voditi evidenciju o prekovremenom radu i vikendima.
+5. Meni korisnika i administratora je objašnjen kroz ostale odgovore. Izgled istog prepušten je Vama.
+num. Ukoliko Vi pronađede već postojeću aplikaciju koja odgovara dogovorenim funkcionalnostima možete ju iskoristiti kao vodilju ili inspiraciju za proširivanje funkcionalnosti.
+6. Izbor boja je prepušten Vama.
+7. Broj prozora te sveukupni izgled prozora je prepušten Vama na izbor.
+8. Nije potrebno dodavati lokaciju, samo detaljniji opis poslova i njihov status(odrađen, nedovšen i sl. što je Vama opet prepušteno da odaberete)
+9. Poslovi ne trebaju sadržavati slike. Taskovi u toku jednog dana bi trebali vremenski pokriti radno vrijeme (minimalni i maksimalni broj taskova nije određen).
+10. Nije potrebno pratiti dolazak te odlazak s posla. Bitno je da taskovi vremenski pokriju radno vrijeme te se tako određuje prisustvo na poslu.
+11. Admin bi trebao moći vršiti pretragu svojih podređenih po imenu i prezimenu. Ostale pretrage nisu neophodne.
+12. Podatke će biti potrebno spremiti u datoteku. Za korisnike potrebno je sačuvati dnevne taskove, opise i status dok je administratoru omogućeno sačuvavanje uposlenih i njihovih podataka.
+ 
